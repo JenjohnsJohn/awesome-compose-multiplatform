@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Compose Multiplatform",
+    "url": "https://github.com/JetBrains/compose-multiplatform",
+    "reason": "Start with the sample matching the targets you can run."
+  },
+  {
+    "name": "Kotlin Multiplatform",
+    "url": "https://kotlinlang.org/docs/multiplatform/get-started.html",
+    "reason": "Choose shared business logic alone if the UI has platform-specific navigation."
+  },
+  {
+    "name": "Compose resources",
+    "url": "https://kotlinlang.org/docs/multiplatform/compose-multiplatform-resources.html",
+    "reason": "Share strings and drawables across targets. Test fallback locale behavior."
+  },
+  {
+    "name": "Coroutines",
+    "url": "https://github.com/Kotlin/kotlinx.coroutines",
+    "reason": "Cancel obsolete loads when selection changes. Keep ownership outside composables."
+  }
+]
